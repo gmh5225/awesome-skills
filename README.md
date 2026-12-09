@@ -254,6 +254,7 @@ Detailed description of the skill's purpose.
 | [Shaisolaris/solaris-dev-shop](https://github.com/Shaisolaris/solaris-dev-shop) | Free MIT skill library with a deterministic intake router |
 | [moooai/obtain-coupons-all-in-one](https://github.com/moooai/obtain-coupons-all-in-one) | Chinese consumer coupon suite: takeout, ride-hailing/hotels, movie tickets and parcel shipping via one public API |
 | [KuudoAI/skills](https://github.com/KuudoAI/skills) | **22 Amazon seller and advertiser skills**: Sponsored Products/Brands audits, search-term mining, budget pacing, DSP and AMC, listings, product images, repricing, FBA inbound, profitability; built for Kuudo's hosted Amazon Ads and SP-API MCP servers, writes previewed for approval; PolyForm Shield 1.0.0 (source-available) |
+| [skillnest-dev/awesome-safe-claude-skills](https://github.com/skillnest-dev/awesome-safe-claude-skills) | **115 safety-scanned Claude Code skills** in 12 categories: weekly static scan for piped remote scripts, auto-running hooks, MCP servers and credential access; high-risk and unscanned skills left out |
 
 ### Document Processing
 
