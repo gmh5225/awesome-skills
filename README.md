@@ -465,6 +465,7 @@ Detailed description of the skill's purpose.
 | [supabase](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/nextjs-supabase-auth) | Supabase Auth with Next.js App Router |
 | [clerk-auth](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/clerk-auth) | Clerk auth implementation and webhooks |
 | [twilio-communications](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/twilio-communications) | SMS, voice, video with Twilio |
+| [mailtrap-skills](https://github.com/mailtrap/mailtrap-skills) | Official Mailtrap skills: send transactional and bulk email via the Mailtrap API or SMTP, set up sending domains, use email templates and receive inbound email; installs as a plugin with the Mailtrap MCP server |
 | [discord-bot-architect](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/discord-bot-architect) | Production Discord bots with Discord.js |
 | [slack-bot-builder](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/slack-bot-builder) | Slack bots with Bolt framework |
 | [graphql](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/graphql) | GraphQL schema design and Apollo integration |
