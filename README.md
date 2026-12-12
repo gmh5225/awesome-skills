@@ -455,6 +455,7 @@ Detailed description of the skill's purpose.
 | [loki-mode](https://github.com/asklokesh/claudeskill-loki-mode) | Multi-agent autonomous startup system |
 | [agent-self-audit](https://github.com/Xxt-XN/agent-self-audit) | Self-evolving agent health check. 13 check items, 3 self-evolution loops (error→hard rule, skills→market comparison, config→health prescription). Zero-config bootstrap. Cross-platform: Claude Code/Codex CLI/Cursor/Windsurf/Gemini CLI. |
 | [odai](https://github.com/orziz/odai/tree/main/skills/odai) | General-purpose agent governance for goal and evidence alignment, responsibility routing, authorization and safety boundaries, and verified delivery |
+| [trustabl-scan](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan) | Self-audit AI agent, tool, subagent and MCP-server code for security and reliability misconfigurations with Trustabl's deterministic scanner (via the plugin's bundled MCP server) before committing, then guide remediation of the findings |
 
 ### Integrations & APIs
 
