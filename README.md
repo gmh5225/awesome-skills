@@ -377,6 +377,7 @@ Detailed description of the skill's purpose.
 |-------|-------------|
 | [Claude-Ally-Health](https://github.com/huifer/Claude-Ally-Health) | Health assistant for medical report analysis and wellness suggestions |
 | [healthcare-job-search](https://github.com/yumaheymans/carejobs-mcp/tree/main/skills/healthcare-job-search) | Answer US healthcare job and posted-pay questions through the free CareJobs.Now MCP server or JSON endpoints; no account or API key |
+| [health-vietnam](https://github.com/healthvietnam/healthvietnam.com) | 5 installable clinical/nutrition `SKILL.md` skills, zero-auth Remote MCP (`https://healthvietnam.com/mcp`, 37 calculators), 41 WHO Asia-Pacific web tools, and 15-language health directory |
 
 ### Cybersecurity & Penetration Testing
 
