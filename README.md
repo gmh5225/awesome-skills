@@ -263,6 +263,7 @@ Detailed description of the skill's purpose.
 | [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) | Generate polished presentations using Reveal.js HTML framework |
 | [epub-translator](https://github.com/Nebu1eto/skills/tree/main/epub-translator) | Translate EPUB ebooks between languages with parallel processing and quality validation |
 | [pdf-translator](https://github.com/Nebu1eto/skills/tree/main/pdf-translator) | Translate PDF documents with layout preservation, supports academic papers and Markdown/PDF output |
+| [eu-einvoice-skill](https://github.com/francis-lhj1994/eu-einvoice-skill) | European EN 16931 electronic invoicing (XRechnung 3.0, Factur-X 1.07 ISO 19005-3 PDF/A-3b, ZUGFeRD 2.4, Peppol BIS 3.0, KSeF FA(3)), TypeCode 381 credit notes, EU VAT / GoBD SHA-256 audit archives, DATEV EXTF / French FEC, and ISO 20022 SEPA pain.001 / pain.008 / camt.053; includes CLI and keyless 12-tool Remote MCP (`https://levelpdf.com/mcp`, MIT) |
 
 ### Development & Code Tools
 
