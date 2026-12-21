@@ -218,6 +218,7 @@ Detailed description of the skill's purpose.
 | [Dammyjay93/interface-design](https://github.com/Dammyjay93/interface-design) | Design engineering for Claude Code: craft, memory, and enforcement for consistent UI |
 | [ognjengt/founder-skills](https://github.com/ognjengt/founder-skills) | **20+ skills for founders**: PRD, CRO, viral hooks, GTM, X/LinkedIn writing, outreach, pricing, Product Hunt launch |
 | [OpenZeppelin/openzeppelin-skills](https://github.com/OpenZeppelin/openzeppelin-skills) | Secure smart contracts with OpenZeppelin: develop, setup (Solidity/Cairo/Stylus/Stellar), upgrade; optional MCP for generation |
+| [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | **37 game-dev agent skills**: 2D character sprite pipeline (Web & Godot 4), 60-rule game-feel repo auditor CLI, CRT shaders, combat feel; 28 live labs on gameskill.dev |
 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | **100+ PM skills**: discovery, strategy, execution, launch, growth across 8 plugins; PRD, OKRs, GTM, North Star; Claude Code/Cowork/Cursor |
 | [pluginagentmarketplace/custom-plugin-game-developer](https://github.com/pluginagentmarketplace/custom-plugin-game-developer) | **7 agents, 21 skills**: game design, programming (Unity/Unreal), graphics, audio, networking, tools, publishing |
 | [obra/superpowers](https://github.com/obra/superpowers) | Core skills library with 20+ battle-tested skills including TDD, debugging |
