@@ -491,6 +491,7 @@ Detailed description of the skill's purpose.
 | [toprank](https://github.com/nowork-studio/toprank) | 9 SEO and Google Ads skills for Claude Code: auditing and optimization |
 | [lognorm](https://github.com/lognorm/lognorm-mcp/tree/main/skills/lognorm) | Work a site's SEO and AI-visibility (GEO) backlog through the hosted LogNorm MCP server: audits, fixes, content, AI-answer tracking |
 | [image-optimization-skill](https://github.com/IgorVaryvoda/image-optimization-skill) | 8 skills for image and video delivery: Core Web Vitals (LCP/CLS), srcset/sizes, AVIF/WebP, lazy loading, HLS and posters, plus Sirv image CDN workflows |
+| [seonix](https://github.com/seonix-ai/mcp/tree/main/plugins/seonix/skills) | 3 skills for SEO work through the hosted Seonix MCP server: site audit and fix plan, on-page fixes the site owner approves, content planning, article scoring and publishing |
 
 ### Framework Documentation
 
