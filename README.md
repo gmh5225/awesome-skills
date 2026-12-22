@@ -324,6 +324,7 @@ Detailed description of the skill's purpose.
 | [Dev Browser](https://github.com/SawyerHood/dev-browser) | Web browser capability for agents |
 | [feishu-inout](https://github.com/joe960913/feishu-inout) | Lark/Feishu docs, messaging, calendar & bitable integration |
 | [Sheets CLI](https://github.com/gmickel/sheets-cli) | Google Sheets CLI automation |
+| [skillset](https://github.com/flaviusfulga/skillset/tree/main/skills/skillset) | Switch active skills with profiles, globally or per project, and report the token cost of each set |
 | [Spotify Skill](https://github.com/fabioc-aloha/spotify-skill) | Spotify API integration |
 | [linear-claude-skill](https://github.com/wrsmith108/linear-claude-skill) | Manage Linear issues, projects, and teams |
 | [n8n-skills](https://github.com/czlonkowski/n8n-skills) | n8n workflow automation skills |
