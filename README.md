@@ -546,6 +546,7 @@ Detailed description of the skill's purpose.
 - [TokRepo](https://tokrepo.com) - Curated registry of 600+ agent skills and MCP servers; cross-platform, community-ranked; covers skills, MCP, prompts, scripts, workflows, and configs
 - [CreatorSkills](https://creatorskills.co) - Marketplace of 30+ downloadable AI skills for content creators; covers YouTube scripting, sponsorship analysis, content repurposing, and audience growth
 - [RemoteOpenClaw](https://remoteopenclaw.com) - Directory of AI agent skills, plugins, and MCP servers for Claude Code, OpenClaw, Hermes, and Codex
+- [AI Skill Studio](https://aiskillstudio.destinystudio.in) - Free searchable directory of 4,800+ open-source agent skills, with SKILL.md previews, licences and install commands
 
 
 ## Supporting Tools
