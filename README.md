@@ -263,6 +263,7 @@ Detailed description of the skill's purpose.
 | [revealjs-skill](https://github.com/ryanbbrown/revealjs-skill/tree/main) | Generate polished presentations using Reveal.js HTML framework |
 | [epub-translator](https://github.com/Nebu1eto/skills/tree/main/epub-translator) | Translate EPUB ebooks between languages with parallel processing and quality validation |
 | [pdf-translator](https://github.com/Nebu1eto/skills/tree/main/pdf-translator) | Translate PDF documents with layout preservation, supports academic papers and Markdown/PDF output |
+| [pdf-redaction-audit](https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit) | Audit local PDFs offline via read-only MCP (`audit_pdf_bytes_locally`) to catch fake black-box redactions leaking underlying text, hidden annotations, or residual `/Info` and XMP metadata. |
 
 ### Development & Code Tools
 
