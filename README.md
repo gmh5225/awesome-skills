@@ -418,6 +418,7 @@ Detailed description of the skill's purpose.
 | [launch-strategy](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/launch-strategy) | Product launches and go-to-market strategies |
 | [programmatic-seo](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/programmatic-seo) | SEO-driven pages at scale |
 | [marketing-ideas](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/marketing-ideas) | 140 proven SaaS marketing strategies |
+| [leadsets-skills](https://github.com/leadsets/leadsets-skills) | GTM skills for Claude, ChatGPT and Cursor: B2B prospect lists, contact enrichment and email verification, account research and CRM cleanup |
 | [marketing-psychology](https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology) | 70+ mental models for marketing |
 | [ab-test-setup](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-test-setup) | Plan and implement A/B tests |
 | [analytics-tracking](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics-tracking) | GA4, GTM, and event tracking setup |
