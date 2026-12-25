@@ -511,6 +511,7 @@ Detailed description of the skill's purpose.
 | [3d-web-experience](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/3d-web-experience) | Three.js, React Three Fiber, WebGL |
 | [interactive-portfolio](https://github.com/sickn33/antigravity-awesome-skills/tree/main/skills/interactive-portfolio) | Developer/designer portfolios |
 | [VishiATChoudhary/reels](https://github.com/VishiATChoudhary/reels/tree/main/skills/reels-setup) | Spec-driven 9:16 story reels on Remotion, cut to the song's drop; powers [@hey_synapse](https://www.instagram.com/hey_synapse/) |
+| [itwalks](https://github.com/abdumutalipabay0/itwalks/tree/main/skills/itwalks) | Small walking robots with hobby servos: the agent draws the body, the skill searches for a gait in MuJoCo, tests it in 100 simulated worlds and writes the Arduino, ESP32 or Raspberry Pi Pico program; simulation only, no robot built yet |
 
 ### Notion Skills
 
