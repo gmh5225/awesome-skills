@@ -437,6 +437,7 @@ Detailed description of the skill's purpose.
 | [bulkpublish-ai-toolkit](https://github.com/azeemkafridi/bulkpublish-ai-toolkit) | Skills for drafting, scheduling, cross-posting and measuring social posts on 15 platforms through the BulkPublish MCP server |
 | [takeout-coupon](https://github.com/moooai/takeout-coupon) | Fetch live Meituan / Ele.me / JD food-delivery promo codes (口令) plus QR claim pages from a public no-auth API |
 | [AltoRank](https://github.com/AltoRank/altorank/tree/main/plugins/altorank/skills/altorank) | Skill + hosted MCP for SEO readiness audits, Search Console, keyword research and drafts into a review queue |
+| [rankinpublic-submit](https://github.com/sonnet35/rankinpublic-agents) | Submit SaaS/web products to RankInPublic (DR 55 directory) via keyless JSON API (`POST /api/agent/submit`) with free nofollow or free dofollow via badge/social mention |
 
 ### AI Agents & LLM Development
 
